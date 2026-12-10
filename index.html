@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Nogueira Wallace · Développeur full-stack</title>
+  <meta name="description" data-i18n-attr="content:meta.description"
+        content="Ancien légionnaire devenu développeur full-stack (Laravel, React, Python/FastAPI). Recherche alternance à Aix-en-Provence / Marseille.">
+
+  <!-- Aperçu quand le lien est partagé (LinkedIn, WhatsApp…) -->
+  <meta property="og:title" content="Nogueira Wallace · Développeur full-stack">
+  <meta property="og:description" content="Ancien légionnaire devenu développeur full-stack. Recherche alternance à Aix-en-Provence / Marseille.">
+  <meta property="og:image" content="img/photos/wallace.webp">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Aller au contenu</a>
+
+  <!-- ========== EN-TÊTE ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">WallaceProjects©</a>
+
+      <nav class="nav" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.label">
+        <a href="#about" data-i18n="nav.about">Qui suis-je ?</a>
+        <a href="#projects" data-i18n="nav.projects">Projets</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== ACCUEIL ========== -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Développeur full-stack · Laravel · React · Python</p>
+          <p class="hero__hello"><span data-i18n="hero.hello">Bonjour, je suis</span> <strong>Nogueira Wallace</strong></p>
+          <h1 class="hero__title" data-i18n="hero.title">Ancien légionnaire. Aujourd'hui, développeur full‑stack.</h1>
+          <p class="hero__lead" data-i18n="hero.text">Né au Brésil, j'ai servi 8 ans dans la Légion étrangère. J'y ai appris la rigueur, l'esprit d'équipe et le calme sous pression, et je les applique aujourd'hui au code.</p>
+          <p class="hero__lead" data-i18n="hero.text2">Je construis des applications web complètes, de l'API à l'interface, avec Laravel, React et Python/FastAPI, et j'y intègre de l'IA quand elle apporte une vraie valeur.</p>
+
+          <p class="badge-alternance">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Recherche alternance · Bachelor Concepteur Développeur & IA (Studi)</span>
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects" data-i18n="hero.ctaProjects">Voir mes projets</a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero.ctaContact">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="hero__photo">
+          <img src="img/photos/wallace.webp" width="800" height="866"
+               alt="Nogueira Wallace, développeur full-stack" data-i18n-attr="alt:hero.photoAlt">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== QUI SUIS-JE ========== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section__title" data-i18n="about.title">Qui suis-je ?</h2>
+
+        <div class="about__grid">
+          <figure class="about__photo">
+            <img src="img/photos/legion.webp" width="800" height="836" loading="lazy"
+                 alt="Wallace en tenue de légionnaire avec le képi blanc, devant le monument aux morts de la Légion à Aubagne"
+                 data-i18n-attr="alt:about.photoAlt">
+            <figcaption data-i18n="about.caption">Aubagne, le jour de mon départ de la Légion. Un nouveau départ commençait.</figcaption>
+          </figure>
+
+          <div class="about__text">
+            <p class="about__lead" data-i18n="about.lead">Il y a quelques années, je portais le képi blanc. Aujourd'hui, j'écris du code.</p>
+            <p data-i18n="about.p1">Après 8 ans à la Légion étrangère, j'ai choisi de me reconvertir dans le développement web. Ce qui m'a plu tout de suite : construire quelque chose de concret, qui sert vraiment aux gens.</p>
+            <p data-i18n="about.p2">Depuis, j'ai travaillé sur plusieurs projets, dont HUMANKIND, une plateforme d'entraide où j'ai développé un petit service d'IA (Python, FastAPI) qui comprend et classe automatiquement les demandes, relié à une API Laravel et une interface React.</p>
+            <p data-i18n="about.p3">Brésil, Légion, puis le code… j'ai l'habitude des nouveaux départs.</p>
+
+            <h3 class="about__subtitle" data-i18n="about.bringTitle">Ce que j'apporte</h3>
+            <ul class="bring">
+              <li data-i18n="about.bring1">L'envie d'apprendre</li>
+              <li data-i18n="about.bring2">Le sens du travail bien fait</li>
+              <li data-i18n="about.bring3">L'habitude de m'adapter vite</li>
+              <li data-i18n="about.bring4">Trilingue : français, portugais, anglais</li>
+            </ul>
+
+            <h3 class="about__subtitle" data-i18n="about.stackTitle">Ma stack</h3>
+            <ul class="chips">
+              <li>Laravel</li><li>PHP</li><li>React</li><li>JavaScript</li>
+              <li>Python</li><li>FastAPI</li><li>NLP</li><li>PostgreSQL</li>
+              <li>MySQL</li><li>MongoDB</li><li>WordPress</li><li>Git</li><li>Postman</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJETS ========== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2 class="section__title" data-i18n="projects.title">Mes projets</h2>
+        <p class="section__intro" data-i18n="projects.intro">Du premier pas au dernier projet : mon parcours, projet après projet.</p>
+
+        <div class="timeline">
+          <p class="timeline__end timeline__end--last">
+            <span aria-hidden="true">🚩</span> <span data-i18n="projects.last">Dernier projet</span>
+          </p>
+
+          <!-- Les cartes sont générées par js/projects.js à partir de data/projects.json -->
+          <ol class="timeline__list" id="projects-list" aria-live="polite"></ol>
+
+          <p class="timeline__end timeline__end--first">
+            <span aria-hidden="true">👣</span> <span data-i18n="projects.first">Premier projet</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <div class="container contact__box">
+        <h2 class="section__title" data-i18n="contact.title">Je cherche une alternance</h2>
+        <p class="contact__text" data-i18n="contact.text">Je viens d'être admis au Bachelor Concepteur Développeur & IA chez Studi, et je cherche une entreprise pour m'accueillir en alternance. Si vous recrutez, ou si vous connaissez quelqu'un qui recrute, je serais ravi d'échanger.</p>
+
+        <ul class="contact__facts">
+          <li><span aria-hidden="true">📍</span> <span data-i18n="contact.where">Aix-en-Provence / Marseille et alentours</span></li>
+          <li><span aria-hidden="true">📅</span> <span data-i18n="contact.duration">18 mois, disponible dès maintenant</span></li>
+          <li><span aria-hidden="true">🔄</span> <span data-i18n="contact.rhythm">Rythme flexible, adapté aux besoins de l'entreprise</span></li>
+          <li><span aria-hidden="true">💻</span> <span>Laravel, React, Python / FastAPI, NLP</span></li>
+        </ul>
+
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:wallace_plis@hotmail.com" data-i18n="contact.email">M'écrire un email</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/nogueira-wallace96" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/wall966" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="logo">WallaceProjects©</p>
+    <p class="footer__small">© <span id="year">2026</span> Nogueira Wallace</p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Nogueira Wallace · Développeur full-stack",
+    "description": "Ancien légionnaire devenu développeur full-stack (Laravel, React, Python/FastAPI). Recherche alternance à Aix-en-Provence / Marseille."
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "label": "Navigation principale",
+    "about": "Qui suis-je ?",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "lang": {
+    "label": "Choisir la langue"
+  },
+  "hero": {
+    "hello": "Bonjour, je suis",
+    "eyebrow": "Développeur full-stack · Laravel · React · Python",
+    "title": "Ancien légionnaire. Aujourd'hui, développeur full‑stack.",
+    "text": "Né au Brésil, j'ai servi 8 ans dans la Légion étrangère. J'y ai appris la rigueur, l'esprit d'équipe et le calme sous pression, et je les applique aujourd'hui au code.",
+    "text2": "Je construis des applications web complètes, de l'API à l'interface, avec Laravel, React et Python/FastAPI, et j'y intègre de l'IA quand elle apporte une vraie valeur.",
+    "badge": "Recherche alternance · Bachelor Concepteur Développeur & IA (Studi)",
+    "ctaProjects": "Voir mes projets",
+    "ctaContact": "Me contacter",
+    "photoAlt": "Nogueira Wallace, développeur full-stack"
+  },
+  "about": {
+    "title": "Qui suis-je ?",
+    "photoAlt": "Wallace en tenue de légionnaire avec le képi blanc, devant le monument aux morts de la Légion à Aubagne",
+    "caption": "Aubagne, le jour de mon départ de la Légion. Un nouveau départ commençait.",
+    "lead": "Il y a quelques années, je portais le képi blanc. Aujourd'hui, j'écris du code.",
+    "p1": "Après 8 ans à la Légion étrangère, j'ai choisi de me reconvertir dans le développement web. Ce qui m'a plu tout de suite : construire quelque chose de concret, qui sert vraiment aux gens.",
+    "p2": "Depuis, j'ai travaillé sur plusieurs projets, dont HUMANKIND, une plateforme d'entraide où j'ai développé un petit service d'IA (Python, FastAPI) qui comprend et classe automatiquement les demandes, relié à une API Laravel et une interface React.",
+    "p3": "Brésil, Légion, puis le code… j'ai l'habitude des nouveaux départs.",
+    "bringTitle": "Ce que j'apporte",
+    "bring1": "L'envie d'apprendre",
+    "bring2": "Le sens du travail bien fait",
+    "bring3": "L'habitude de m'adapter vite",
+    "bring4": "Trilingue : français, portugais, anglais",
+    "stackTitle": "Ma stack"
+  },
+  "projects": {
+    "title": "Mes projets",
+    "intro": "Du premier pas au dernier projet : mon parcours, projet après projet.",
+    "last": "Dernier projet",
+    "first": "Premier projet",
+    "featured": "⭐ Projet phare",
+    "code": "Voir le code",
+    "demo": "Voir le site",
+    "loading": "Chargement des projets…",
+    "error": "Impossible de charger les projets pour le moment."
+  },
+  "contact": {
+    "title": "Je cherche une alternance",
+    "text": "Je viens d'être admis au Bachelor Concepteur Développeur & IA chez Studi, et je cherche une entreprise pour m'accueillir en alternance. Si vous recrutez, ou si vous connaissez quelqu'un qui recrute, je serais ravi d'échanger.",
+    "where": "Aix-en-Provence / Marseille et alentours",
+    "duration": "18 mois, disponible dès maintenant",
+    "rhythm": "Rythme flexible, adapté aux besoins de l'entreprise",
+    "email": "M'écrire un email"
+  }
+}

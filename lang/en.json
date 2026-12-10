@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Nogueira Wallace · Full-stack developer",
+    "description": "Former French Foreign Legion soldier turned full-stack developer (Laravel, React, Python/FastAPI). Looking for a work-study position in Aix-en-Provence / Marseille."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "label": "Main navigation",
+    "about": "About me",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "lang": {
+    "label": "Choose language"
+  },
+  "hero": {
+    "hello": "Hi, I'm",
+    "eyebrow": "Full-stack developer · Laravel · React · Python",
+    "title": "Former legionnaire. Now a full‑stack developer.",
+    "text": "Born in Brazil, I served 8 years in the French Foreign Legion. There I learned discipline, teamwork and how to stay calm under pressure, and today I bring them to my code.",
+    "text2": "I build complete web applications, from the API to the interface, with Laravel, React and Python/FastAPI, and I add AI where it brings real value.",
+    "badge": "Looking for a work-study position · Bachelor's in Software Design & AI (Studi)",
+    "ctaProjects": "See my projects",
+    "ctaContact": "Contact me",
+    "photoAlt": "Nogueira Wallace, full-stack developer"
+  },
+  "about": {
+    "title": "About me",
+    "photoAlt": "Wallace in Foreign Legion uniform with the white kepi, in front of the Legion memorial in Aubagne",
+    "caption": "Aubagne, the day I left the Legion. A new beginning was starting.",
+    "lead": "A few years ago, I wore the white kepi. Today, I write code.",
+    "p1": "After 8 years in the French Foreign Legion, I chose to retrain as a web developer. What I loved right away: building something concrete that genuinely helps people.",
+    "p2": "Since then, I have worked on several projects, including HUMANKIND, a mutual-aid platform where I built a small AI service (Python, FastAPI) that understands and automatically categorizes requests, connected to a Laravel API and a React interface.",
+    "p3": "Brazil, the Legion, then code… I'm used to new beginnings.",
+    "bringTitle": "What I bring",
+    "bring1": "A real eagerness to learn",
+    "bring2": "Pride in a job well done",
+    "bring3": "The habit of adapting quickly",
+    "bring4": "Trilingual: French, Portuguese, English",
+    "stackTitle": "My stack"
+  },
+  "projects": {
+    "title": "My projects",
+    "intro": "From the first step to the latest project: my journey, one project at a time.",
+    "last": "Latest project",
+    "first": "First project",
+    "featured": "⭐ Featured project",
+    "code": "View code",
+    "demo": "Visit site",
+    "loading": "Loading projects…",
+    "error": "Projects could not be loaded right now."
+  },
+  "contact": {
+    "title": "I'm looking for a work-study position",
+    "text": "I have just been admitted to the Bachelor's in Software Design & AI at Studi, and I'm looking for a company to host me as a work-study student (alternance). If you are hiring, or know someone who is, I would be glad to talk.",
+    "where": "Aix-en-Provence / Marseille area",
+    "duration": "18 months, available now",
+    "rhythm": "Flexible schedule, adapted to the company's needs",
+    "email": "Send me an email"
+  }
+}

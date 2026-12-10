@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Nogueira Wallace · Desenvolvedor full-stack",
+    "description": "Ex-legionário que virou desenvolvedor full-stack (Laravel, React, Python/FastAPI). Em busca de uma vaga de alternância em Aix-en-Provence / Marselha."
+  },
+  "nav": {
+    "skip": "Ir para o conteúdo",
+    "label": "Navegação principal",
+    "about": "Quem sou eu?",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "lang": {
+    "label": "Escolher o idioma"
+  },
+  "hero": {
+    "hello": "Olá, eu sou",
+    "eyebrow": "Desenvolvedor full-stack · Laravel · React · Python",
+    "title": "Ex-legionário. Hoje, desenvolvedor full‑stack.",
+    "text": "Nascido no Brasil, servi 8 anos na Legião Estrangeira. Lá aprendi rigor, espírito de equipe e calma sob pressão, e hoje aplico tudo isso no código.",
+    "text2": "Construo aplicações web completas, da API à interface, com Laravel, React e Python/FastAPI, e integro IA quando ela traz um valor real.",
+    "badge": "Em busca de alternância · Bachelor Concepteur Développeur & IA (Studi)",
+    "ctaProjects": "Ver meus projetos",
+    "ctaContact": "Fale comigo",
+    "photoAlt": "Nogueira Wallace, desenvolvedor full-stack"
+  },
+  "about": {
+    "title": "Quem sou eu?",
+    "photoAlt": "Wallace com o uniforme da Legião Estrangeira e o quepe branco, diante do monumento aos mortos da Legião em Aubagne",
+    "caption": "Aubagne, o dia em que deixei a Legião. Um novo começo estava começando.",
+    "lead": "Alguns anos atrás, eu usava o quepe branco. Hoje, eu escrevo código.",
+    "p1": "Depois de 8 anos na Legião Estrangeira, escolhi fazer a transição para o desenvolvimento web. O que me conquistou logo de cara: construir algo concreto, que realmente serve às pessoas.",
+    "p2": "Desde então, trabalhei em vários projetos, entre eles o HUMANKIND, uma plataforma de ajuda mútua onde desenvolvi um pequeno serviço de IA (Python, FastAPI) que entende e classifica automaticamente os pedidos, ligado a uma API Laravel e a uma interface React.",
+    "p3": "Brasil, Legião, e depois o código… estou acostumado a recomeços.",
+    "bringTitle": "O que eu trago",
+    "bring1": "Vontade de aprender",
+    "bring2": "O compromisso com o trabalho bem feito",
+    "bring3": "O hábito de me adaptar rápido",
+    "bring4": "Trilíngue: francês, português, inglês",
+    "stackTitle": "Minha stack"
+  },
+  "projects": {
+    "title": "Meus projetos",
+    "intro": "Do primeiro passo ao projeto mais recente: minha trajetória, projeto após projeto.",
+    "last": "Último projeto",
+    "first": "Primeiro projeto",
+    "featured": "⭐ Projeto destaque",
+    "code": "Ver o código",
+    "demo": "Ver o site",
+    "loading": "Carregando os projetos…",
+    "error": "Não foi possível carregar os projetos no momento."
+  },
+  "contact": {
+    "title": "Estou em busca de uma alternância",
+    "text": "Acabo de ser admitido no Bachelor Concepteur Développeur & IA da Studi e procuro uma empresa para me receber em alternância (formação em regime de estudo e trabalho). Se você está contratando, ou conhece alguém que esteja, vou adorar conversar.",
+    "where": "Aix-en-Provence / Marselha e arredores",
+    "duration": "18 meses, disponível imediatamente",
+    "rhythm": "Ritmo flexível, adaptado às necessidades da empresa",
+    "email": "Me mande um e-mail"
+  }
+}

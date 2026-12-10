@@ -1,0 +1,117 @@
+[
+  {
+    "id": "humankind",
+    "featured": true,
+    "image": "img/projects/humankind.webp",
+    "stack": ["Laravel", "React", "PostgreSQL", "FastAPI", "Python"],
+    "github": "https://github.com/wall966/Project-HUMANKIND",
+    "demo": null,
+    "context": {
+      "fr": "Projet solo",
+      "en": "Solo project",
+      "pt": "Projeto individual"
+    },
+    "title": {
+      "fr": "HUMANKIND",
+      "en": "HUMANKIND",
+      "pt": "HUMANKIND"
+    },
+    "description": {
+      "fr": "Plateforme d'entraide où chacun offre son temps : une conversation en anglais, un cours de jardinage, de l'aide pour les courses. Un service d'IA en Python lit la description et choisit automatiquement la catégorie, en français, portugais ou anglais. Les coordonnées ne sont partagées qu'aux participants acceptés. Projet full-stack conçu seul, chaque route de l'API testée avec Postman.",
+      "en": "A mutual-aid platform where people offer their free time: an English conversation, a gardening lesson, help with groceries. A Python AI service reads the description and picks the category automatically, in French, Portuguese or English. Contact details are only shared with approved participants. A full-stack project I built on my own, with every API route tested in Postman.",
+      "pt": "Plataforma de ajuda mútua onde cada pessoa oferece seu tempo: uma conversa em inglês, uma aula de jardinagem, uma ajuda com as compras. Um serviço de IA em Python lê a descrição e escolhe a categoria automaticamente, em francês, português ou inglês. Os contatos só são compartilhados com os participantes aceitos. Projeto full-stack desenvolvido sozinho, com todas as rotas da API testadas no Postman."
+    }
+  },
+  {
+    "id": "ilostmycabron",
+    "featured": true,
+    "image": "img/projects/ilostmycabron.webp",
+    "stack": ["React", "Node.js", "Express", "MongoDB", "Supabase"],
+    "github": "https://github.com/wall966/iLostMyCabron",
+    "demo": null,
+    "context": {
+      "fr": "Projet en équipe",
+      "en": "Team project",
+      "pt": "Projeto em equipe"
+    },
+    "title": {
+      "fr": "I Lost My Cabron",
+      "en": "I Lost My Cabron",
+      "pt": "I Lost My Cabron"
+    },
+    "description": {
+      "fr": "Plateforme de signalement d'animaux perdus et trouvés, développée en équipe. Connexion Google, mode invité avec code de suivi, géolocalisation, espace administrateur, mode sombre, et un site en 3 langues avec traduction automatique des annonces. « Cabron », c'est l'idée du compagnon, du pote : un clin d'œil d'un membre brésilien de l'équipe.",
+      "en": "A platform for reporting lost and found pets, built as a team. Google sign-in, guest mode with a tracking code, geolocation, an admin area, dark mode, and a site in 3 languages with automatic translation of listings. \"Cabron\" stands for a companion, a buddy: a nod from a Brazilian member of the team.",
+      "pt": "Plataforma para anunciar animais perdidos e encontrados, desenvolvida em equipe. Login com Google, modo visitante com código de acompanhamento, geolocalização, área de administrador, modo escuro e um site em 3 idiomas com tradução automática dos anúncios. \"Cabron\" representa a ideia de companheiro, de parceiro: uma homenagem de um membro brasileiro da equipe."
+    }
+  },
+  {
+    "id": "wordpress-community-centre",
+    "featured": true,
+    "image": "img/projects/centre-social.webp",
+    "stack": ["WordPress", "PHP", "Apache", "MySQL", "OVH"],
+    "github": "https://github.com/wall966/wordpress-community-centre",
+    "demo": "https://www.centresocialduparc.fr",
+    "context": {
+      "fr": "Stage · août–octobre 2026",
+      "en": "Internship · August–October 2026",
+      "pt": "Estágio · agosto–outubro de 2026"
+    },
+    "title": {
+      "fr": "Site du Centre Social du Parc",
+      "en": "Centre Social du Parc website",
+      "pt": "Site do Centre Social du Parc"
+    },
+    "description": {
+      "fr": "Site en production d'un centre social à Amplepuis, sur lequel j'ai travaillé pendant mon stage. Snippets PHP sur mesure, optimisation des performances (cache, images WebP), sécurité (HTTPS, en-têtes HTTP), formulaires d'inscription avec emails automatiques, et documentation technique pour les futurs développeurs.",
+      "en": "A live website for a community centre in Amplepuis, France, which I worked on during my internship. Custom PHP snippets, performance optimisation (caching, WebP images), security (HTTPS, HTTP headers), registration forms with automatic emails, and technical documentation for future developers.",
+      "pt": "Site em produção de um centro social em Amplepuis, na França, no qual trabalhei durante meu estágio. Snippets PHP sob medida, otimização de desempenho (cache, imagens WebP), segurança (HTTPS, cabeçalhos HTTP), formulários de inscrição com e-mails automáticos e documentação técnica para os próximos desenvolvedores."
+    }
+  },
+  {
+    "id": "raizes-do-nordeste",
+    "featured": false,
+    "image": "img/projects/raizes.webp",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/wall966/ProjetRaizesNordeste",
+    "demo": null,
+    "context": {
+      "fr": "Projet académique · UNINTER",
+      "en": "Academic project · UNINTER",
+      "pt": "Projeto acadêmico · UNINTER"
+    },
+    "title": {
+      "fr": "Raízes do Nordeste",
+      "en": "Raízes do Nordeste",
+      "pt": "Raízes do Nordeste"
+    },
+    "description": {
+      "fr": "Prototype de borne de commande en libre-service pour une chaîne de restaurants. Menu généré dynamiquement, filtres par catégorie, panier flottant, calcul automatique du total et numéro de commande. Sans framework, avec des maquettes réalisées au préalable sur Whimsical.",
+      "en": "A prototype of a self-service ordering kiosk for a restaurant chain. Dynamically rendered menu, category filters, a floating cart, automatic total calculation and an order number. No framework, with wireframes designed beforehand in Whimsical.",
+      "pt": "Protótipo de um totem de autoatendimento para uma rede de restaurantes. Cardápio gerado dinamicamente, filtros por categoria, carrinho flutuante, cálculo automático do total e número do pedido. Sem framework, com wireframes feitos antes no Whimsical."
+    }
+  },
+  {
+    "id": "interface-school",
+    "featured": false,
+    "image": "img/projects/interface-school.webp",
+    "stack": ["HTML", "CSS"],
+    "github": "https://github.com/wall966/interfaceSchool",
+    "demo": null,
+    "context": {
+      "fr": "Projet académique",
+      "en": "Academic project",
+      "pt": "Projeto acadêmico"
+    },
+    "title": {
+      "fr": "Acquérir des connaissances pour la vie",
+      "en": "Knowledge for Life",
+      "pt": "Conhecimento para a vida"
+    },
+    "description": {
+      "fr": "Interface éducative pensée pour des enseignants de villages isolés, qui ont peu d'expérience en informatique. Un design simple et accessible, avec des sections portugais et mathématiques et un espace d'aide aux enseignants.",
+      "en": "An educational interface designed for teachers in remote villages with little computer experience. A simple, accessible design with Portuguese and maths sections and a support area for teachers.",
+      "pt": "Interface educativa pensada para professores de vilarejos isolados, com pouca experiência em informática. Um design simples e acessível, com seções de português e matemática e uma área de apoio aos professores."
+    }
+  }
+]
