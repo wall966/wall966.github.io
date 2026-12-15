@@ -1,5 +1,28 @@
 [
   {
+    "id": "studio-pulse",
+    "featured": true,
+    "image": "img/projects/studio-pulse.webp",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/wall966/Studio-Pulse",
+    "demo": "https://studiopulse.app.br/",
+    "context": {
+      "fr": "Site vitrine",
+      "en": "Landing page",
+      "pt": "Landing page"
+    },
+    "title": {
+      "fr": "Studio Pulse",
+      "en": "Studio Pulse",
+      "pt": "Studio Pulse"
+    },
+    "description": {
+      "fr": "Site en production d'un studio d'entraînement personnalisé à Penápolis, au Brésil. Chaque bouton de réservation ouvre WhatsApp avec un message déjà rédigé selon l'entraînement choisi. Design pensé d'abord pour le mobile, version portugais/anglais, accessibilité, données structurées pour le référencement et Content Security Policy. Sans framework ni dépendance.",
+      "en": "A live website for a personal training studio in Penápolis, Brazil. Each booking button opens WhatsApp with a message already written for the chosen workout. Mobile-first design, Portuguese and English versions, accessibility, structured data for search engines and a Content Security Policy. No frameworks or dependencies.",
+      "pt": "Site em produção de um estúdio de treino personalizado em Penápolis, no Brasil. Cada botão de agendamento abre o WhatsApp com uma mensagem já escrita de acordo com o treino escolhido. Design pensado primeiro para o celular, versão em português e inglês, acessibilidade, dados estruturados para SEO e Content Security Policy. Sem framework nem dependências."
+    }
+  },
+  {
     "id": "humankind",
     "featured": true,
     "image": "img/projects/humankind.webp",
