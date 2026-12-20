@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nogueira Wallace · Développeur full-stack",
-    "description": "Ancien légionnaire devenu développeur full-stack (Laravel, React, Python/FastAPI). Recherche alternance à Aix-en-Provence / Marseille."
+    "description": "Ancien légionnaire devenu développeur full-stack (Laravel, React, PHP). Recherche alternance à Aix-en-Provence / Marseille."
   },
   "nav": {
     "skip": "Aller au contenu",
@@ -15,11 +15,11 @@
   },
   "hero": {
     "hello": "Bonjour, je suis",
-    "eyebrow": "Développeur full-stack · Laravel · React · Python",
+    "eyebrow": "Développeur full-stack · Laravel · React · PHP",
     "title": "Ancien légionnaire. Aujourd'hui, développeur full‑stack.",
     "text": "Né au Brésil, j'ai servi 8 ans dans la Légion étrangère. J'y ai appris la rigueur, l'esprit d'équipe et le calme sous pression, et je les applique aujourd'hui au code.",
-    "text2": "Je construis des applications web complètes, de l'API à l'interface, avec Laravel, React et Python/FastAPI, et j'y intègre de l'IA quand elle apporte une vraie valeur.",
-    "badge": "Recherche alternance · Bachelor Concepteur Développeur & IA (Studi)",
+    "text2": "Je construis des applications web complètes, de l'API à l'interface, avec Laravel et React, et j'y intègre de l'IA quand elle apporte une vraie valeur.",
+    "badge": "Recherche alternance · Bachelor Concepteur Développeur",
     "ctaProjects": "Voir mes projets",
     "ctaContact": "Me contacter",
     "photoAlt": "Nogueira Wallace, développeur full-stack"
@@ -30,7 +30,7 @@
     "caption": "Aubagne, le jour de mon départ de la Légion. Un nouveau départ commençait.",
     "lead": "Il y a quelques années, je portais le képi blanc. Aujourd'hui, j'écris du code.",
     "p1": "Après 8 ans à la Légion étrangère, j'ai choisi de me reconvertir dans le développement web. Ce qui m'a plu tout de suite : construire quelque chose de concret, qui sert vraiment aux gens.",
-    "p2": "Depuis, j'ai travaillé sur plusieurs projets, dont HUMANKIND, une plateforme d'entraide où j'ai développé un petit service d'IA (Python, FastAPI) qui comprend et classe automatiquement les demandes, relié à une API Laravel et une interface React.",
+    "p2": "Depuis, j'ai travaillé sur plusieurs projets, dont HUMANKIND, une plateforme d'entraide où j'ai intégré un service d'IA (FastAPI, embeddings) qui comprend et classe automatiquement les demandes, relié à une API Laravel et une interface React.",
     "p3": "Brésil, Légion, puis le code… j'ai l'habitude des nouveaux départs.",
     "bringTitle": "Ce que j'apporte",
     "bring1": "L'envie d'apprendre",
@@ -52,10 +52,21 @@
   },
   "contact": {
     "title": "Je cherche une alternance",
-    "text": "Je viens d'être admis au Bachelor Concepteur Développeur & IA chez Studi, et je cherche une entreprise pour m'accueillir en alternance. Si vous recrutez, ou si vous connaissez quelqu'un qui recrute, je serais ravi d'échanger.",
+    "text": "Je prépare un Bachelor Concepteur Développeur en alternance, et je cherche une entreprise pour m'accueillir. Si vous recrutez, ou si vous connaissez quelqu'un qui recrute, je serais ravi d'échanger.",
     "where": "Aix-en-Provence / Marseille et alentours",
-    "duration": "18 mois, disponible dès maintenant",
+    "duration": "12 mois, disponible dès maintenant",
     "rhythm": "Rythme flexible, adapté aux besoins de l'entreprise",
-    "email": "M'écrire un email"
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "message": "Message",
+      "send": "Envoyer le message",
+      "sending": "Envoi en cours…",
+      "success": "Merci ! Votre message a bien été envoyé, je vous réponds rapidement.",
+      "error": "Le message n'a pas pu être envoyé. Réessayez, ou écrivez-moi sur LinkedIn.",
+      "title": "Écrivez-moi",
+      "close": "Fermer"
+    },
+    "open": "M'écrire un message"
   }
 }

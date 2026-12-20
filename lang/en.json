@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nogueira Wallace · Full-stack developer",
-    "description": "Former French Foreign Legion soldier turned full-stack developer (Laravel, React, Python/FastAPI). Looking for a work-study position in Aix-en-Provence / Marseille."
+    "description": "Former French Foreign Legion soldier turned full-stack developer (Laravel, React, PHP). Looking for a work-study position in Aix-en-Provence / Marseille."
   },
   "nav": {
     "skip": "Skip to content",
@@ -15,11 +15,11 @@
   },
   "hero": {
     "hello": "Hi, I'm",
-    "eyebrow": "Full-stack developer · Laravel · React · Python",
+    "eyebrow": "Full-stack developer · Laravel · React · PHP",
     "title": "Former legionnaire. Now a full‑stack developer.",
     "text": "Born in Brazil, I served 8 years in the French Foreign Legion. There I learned discipline, teamwork and how to stay calm under pressure, and today I bring them to my code.",
-    "text2": "I build complete web applications, from the API to the interface, with Laravel, React and Python/FastAPI, and I add AI where it brings real value.",
-    "badge": "Looking for a work-study position · Bachelor's in Software Design & AI (Studi)",
+    "text2": "I build complete web applications, from the API to the interface, with Laravel and React, and I add AI where it brings real value.",
+    "badge": "Looking for a work-study position · Bachelor Concepteur Développeur",
     "ctaProjects": "See my projects",
     "ctaContact": "Contact me",
     "photoAlt": "Nogueira Wallace, full-stack developer"
@@ -30,7 +30,7 @@
     "caption": "Aubagne, the day I left the Legion. A new beginning was starting.",
     "lead": "A few years ago, I wore the white kepi. Today, I write code.",
     "p1": "After 8 years in the French Foreign Legion, I chose to retrain as a web developer. What I loved right away: building something concrete that genuinely helps people.",
-    "p2": "Since then, I have worked on several projects, including HUMANKIND, a mutual-aid platform where I built a small AI service (Python, FastAPI) that understands and automatically categorizes requests, connected to a Laravel API and a React interface.",
+    "p2": "Since then, I have worked on several projects, including HUMANKIND, a mutual-aid platform where I integrated an AI service (FastAPI, embeddings) that understands and automatically categorizes requests, connected to a Laravel API and a React interface.",
     "p3": "Brazil, the Legion, then code… I'm used to new beginnings.",
     "bringTitle": "What I bring",
     "bring1": "A real eagerness to learn",
@@ -52,10 +52,21 @@
   },
   "contact": {
     "title": "I'm looking for a work-study position",
-    "text": "I have just been admitted to the Bachelor's in Software Design & AI at Studi, and I'm looking for a company to host me as a work-study student (alternance). If you are hiring, or know someone who is, I would be glad to talk.",
+    "text": "I'm preparing a Bachelor Concepteur Développeur (software design and development) as a work-study programme, and I'm looking for a company to host me. If you are hiring, or know someone who is, I would be glad to talk.",
     "where": "Aix-en-Provence / Marseille area",
-    "duration": "18 months, available now",
+    "duration": "12 months, available now",
     "rhythm": "Flexible schedule, adapted to the company's needs",
-    "email": "Send me an email"
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending…",
+      "success": "Thank you! Your message has been sent, and I'll get back to you soon.",
+      "error": "Your message could not be sent. Please try again, or contact me on LinkedIn.",
+      "title": "Write to me",
+      "close": "Close"
+    },
+    "open": "Send me a message"
   }
 }
