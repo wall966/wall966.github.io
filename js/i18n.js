@@ -36,7 +36,7 @@ const I18n = (() => {
   // 2. Charger le fichier JSON de la langue (une seule fois)
   async function loadDict(lang) {
     if (!cache[lang]) {
-      const response = await fetch(`lang/${lang}.json`);
+      const response = await fetch(`lang/${lang}.json`, { cache: 'no-cache' }); // toujours la dernière version des textes
       if (!response.ok) throw new Error(`lang/${lang}.json : ${response.status}`);
       cache[lang] = await response.json();
     }

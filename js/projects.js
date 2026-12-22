@@ -78,7 +78,8 @@
     try {
       if (!projects) {
         showMessage(I18n.t('projects.loading') || 'Chargement des projets…');
-        const response = await fetch('data/projects.json');
+        // no-cache : le navigateur vérifie toujours si la liste a changé (sinon un nouveau projet peut rester invisible ~10 min)
+        const response = await fetch('data/projects.json', { cache: 'no-cache' });
         if (!response.ok) throw new Error(`data/projects.json : ${response.status}`);
         projects = await response.json();
       }
