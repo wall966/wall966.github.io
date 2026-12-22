@@ -1,5 +1,28 @@
 [
   {
+    "id": "barbearia-do-rafa",
+    "featured": true,
+    "image": "img/projects/barbearia-do-rafa.webp",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/wall966/barbearia_do_rafa",
+    "demo": "https://wall966.github.io/barbearia_do_rafa/",
+    "context": {
+      "fr": "Site vitrine",
+      "en": "Showcase website",
+      "pt": "Site vitrine"
+    },
+    "title": {
+      "fr": "Barbearia do Rafa",
+      "en": "Barbearia do Rafa",
+      "pt": "Barbearia do Rafa"
+    },
+    "description": {
+      "fr": "Site vitrine d'un salon de barbier à Penápolis, au Brésil. Prise de rendez-vous sur WhatsApp avec des messages déjà rédigés, localisation Google Maps, et un carrousel infini des coupes qu'on fait défiler au doigt. Pensé d'abord pour le mobile, en portugais, anglais et espagnol. Les visages des mineurs sont masqués sur les photos, pour respecter la LGPD (le RGPD brésilien). Sans framework ni dépendance.",
+      "en": "A showcase website for a barbershop in Penápolis, Brazil. WhatsApp booking with pre-filled messages, Google Maps location, and an infinite, swipeable carousel of haircuts. Mobile-first, in Portuguese, English and Spanish. The faces of minors are covered in the photos to comply with the LGPD (Brazil's data protection law). No frameworks or dependencies.",
+      "pt": "Site vitrine de uma barbearia em Penápolis, no Brasil. Agendamento pelo WhatsApp com mensagens já escritas, localização no Google Maps e um carrossel infinito de cortes que dá para deslizar com o dedo. Pensado primeiro para o celular, em português, inglês e espanhol. Os rostos de menores são cobertos nas fotos, para respeitar a LGPD. Sem framework nem dependências."
+    }
+  },
+  {
     "id": "studio-pulse",
     "featured": true,
     "image": "img/projects/studio-pulse.webp",
